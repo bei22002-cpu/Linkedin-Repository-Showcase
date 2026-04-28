@@ -11,6 +11,8 @@
   - [🤖 NorthStar AI Platform](#-northstar-ai-platform)
   - [🌐 NorthStar Consulting Website](#-northstar-consulting-website)
   - [🧬 Cellular Signal Substrate](#-cellular-signal-substrate)
+  - [🧠 Latent LLP — Multi-Agent LLM Communication Platform](#-latent-llp--multi-agent-llm-communication-platform)
+  - [⚙️ Small Business n8n Automation](#️-small-business-n8n-automation)
 - [Skills Summary](#-skills-summary)
 - [Connect](#-connect)
 
@@ -130,16 +132,76 @@ A **deterministic cellular AI simulation** that models emergent behaviour across
 
 ---
 
+### 🧠 Latent LLP — Multi-Agent LLM Communication Platform
+
+**Repository:** [latent-comm-platform](https://github.com/bei22002-cpu/latent-comm-platform)
+
+An **event-driven multi-agent platform** where agents communicate using **structured messages**, **embeddings**, and a **Compressed Reasoning Protocol (CRP)** rather than verbose natural language. Engineered for CPU-only hardware with a strong emphasis on token minimisation, determinism, and persistent memory.
+
+**Key Features**
+- **Compressed Reasoning Protocol (CRP)**: compact symbolic payloads (opcodes + args) represent intent, plan, and results — no chat logs passed between agents
+- **Latent-only mode**: agents exchange CRP + embeddings + state diffs; natural language is only produced at the human I/O edge
+- **Modular agent roles**: Planner / Executor / Critic / Memory Manager
+- **CRP-VM + bytecode compiler**: phases 5+ add a full virtual machine with JIT optimisation, speculative execution, and a transactional effect system
+- **Persistent memory**: SQLite with semantic retrieval, vector index support (FAISS / hnswlib), and automatic pruning
+- **Distributed cluster control plane**: TCP worker mode, membership states, cache-summary sync, leader/standby durability model, and journal + snapshot recovery
+- **Fully local-first**: runs deterministically with no external model required; optional Ollama / llama.cpp GGUF integration
+
+**Tech Stack**
+
+| Layer | Technology |
+|-------|-----------|
+| Language | Python 3.11+ |
+| API | FastAPI · Uvicorn |
+| Storage | SQLite · SQLAlchemy |
+| Embeddings | Hash / GGUF / Sentence-Transformers |
+| Vector Index | FAISS · hnswlib (optional) |
+| Local Inference | Ollama · llama-cpp-python (optional) |
+| Distribution | TCP worker protocol (opt-in) |
+| Testing / Benchmarks | pytest · custom benchmark suite |
+
+---
+
+### ⚙️ Small Business n8n Automation
+
+**Repository:** [small-business-n8n-automation](https://github.com/bei22002-cpu/small-business-n8n-automation)
+
+A **production-minded automation starter** that wires a self-hosted **n8n** instance to HubSpot, Gmail, Slack, Google Sheets, and Supabase — automating the full lead-nurture and deal-tracking lifecycle for small businesses without a traditional backend.
+
+**Key Features**
+- HubSpot webhook ingestion for new leads and closed deals
+- 3-step Gmail nurture email sequence with automated follow-ups and a weekly summary report
+- Slack sales alerts on deal events
+- Google Sheets logging for closed-won deals
+- Supabase (Postgres) for durable pipeline state, audit events, and error logging
+- Node.js orchestrator providing validation, idempotency, and HubSpot API calls
+- React dashboard (Vite) for real-time operational totals
+- Full Docker Compose stack for one-command local deployment
+
+**Tech Stack**
+
+| Layer | Technology |
+|-------|-----------|
+| Automation | n8n (self-hosted) |
+| Orchestrator | Node.js · Express |
+| Database | Supabase (PostgreSQL) |
+| Frontend Dashboard | React · TypeScript · Vite |
+| Integrations | HubSpot · Gmail · Slack · Google Sheets |
+| Containerisation | Docker · Docker Compose |
+
+---
+
 ## 🛠 Skills Summary
 
 | Domain | Technologies |
 |--------|-------------|
 | **Frontend** | React · TypeScript · Vite · Three.js · HTML/CSS · JavaScript |
-| **Backend** | FastAPI · Python · Node.js · SQLAlchemy · REST API design |
-| **Databases** | PostgreSQL |
+| **Backend** | FastAPI · Python · Node.js · SQLAlchemy · Express · REST API design |
+| **Databases** | PostgreSQL · Supabase · SQLite |
 | **Auth & Security** | JWT (HS256) · bcrypt · environment-variable secret management |
-| **AI / Simulation** | Agent-based modelling · lead scoring · AI engine orchestration · cellular automata |
+| **AI / Simulation** | Multi-agent systems · CRP · LLM orchestration · lead scoring · cellular automata · embeddings · FAISS · hnswlib |
 | **Medical Tech** | 3-D medical rendering · DICOM pipeline · GLB mesh handling · Three.js |
+| **Automation** | n8n · HubSpot webhooks · Gmail automation · Slack integration · Google Sheets |
 | **DevOps / Infra** | Docker · Docker Compose · Netlify · serverless functions · GitHub Actions |
 | **Data & APIs** | SerpAPI integration · REST API design · Pydantic schemas · httpx |
 
