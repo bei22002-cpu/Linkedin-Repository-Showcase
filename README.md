@@ -22,9 +22,9 @@
 
 ### 🏥 Medical Interface Module
 
-**Repository:** [JohnBeimfohrMedicalInterfacemoduel](https://github.com/bei22002-cpu/JohnBeimfohrMedicalInterfacemoduel)
+**Repository:** [JohnBeimfohrMedicalInterfaceModule](https://github.com/bei22002-cpu/JohnBeimfohrMedicalInterfacemoduel)
 
-An interactive **3-D cardiology exam-room visualisation** platform built for clinical and educational settings. Renders real patient encounter meshes from DICOM/GLB pipelines and supports live scene presets (normal cycle, LAD stenosis, PCI, TAVR). Ships with a fully offline demo mode so clinicians can explore without a network connection.
+An interactive **3-D cardiology exam-room visualization** platform built for clinical and educational settings. Renders real patient encounter meshes from DICOM/GLB pipelines and supports live scene presets (normal cycle, LAD stenosis, PCI, TAVR). Ships with a fully offline demo mode so clinicians can explore without a network connection.
 
 **Key Features**
 - Real-time 3-D heart rendering with scene-preset switching (LAD Stenosis → PCI → TAVR)
