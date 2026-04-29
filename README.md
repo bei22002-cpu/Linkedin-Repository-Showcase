@@ -13,6 +13,7 @@
   - [🧬 Cellular Signal Substrate](#-cellular-signal-substrate)
   - [🧠 Latent LLP — Multi-Agent LLM Communication Platform](#-latent-llp--multi-agent-llm-communication-platform)
   - [⚙️ Small Business n8n Automation](#️-small-business-n8n-automation)
+  - [🧾 Canvas Study Help](#-canvas-study-help)
 - [Skills Summary](#-skills-summary)
 - [Connect](#-connect)
 
@@ -87,7 +88,7 @@ A **modular, AI-driven consulting platform** built across six incremental phases
 
 **Repository:** [business](https://github.com/bei22002-cpu/business)
 
-The **production marketing site** for NorthStar Consulting. Features an interactive AI chatbot that guides visitors through a consultation intake questionnaire, pre-fills a contact form, and submits leads to NorthStar via a Netlify serverless function that sends email notifications — all without a traditional backend server.
+The **production marketing site** for NorthStar Consulting. Features an interactive AI chatbot that guides visitors through a consultation intake questionnaire, pre-fills a contact form, and submits a lead into your pipeline.
 
 **Key Features**
 - Conversational chatbot intake flow that pre-fills the consultation form
@@ -112,7 +113,7 @@ The **production marketing site** for NorthStar Consulting. Features an interact
 
 **Repository:** [cellular-signal-substrate](https://github.com/bei22002-cpu/cellular-signal-substrate)
 
-A **deterministic cellular AI simulation** that models emergent behaviour across four advanced phases: tissue formation, meta-control loops, predictive modelling, and counterfactual scenario analysis. Built as a single, self-contained Python application with a Tkinter GUI — no external ML framework required.
+A **deterministic cellular AI simulation** that models emergent behaviour across four advanced phases: tissue formation, meta-control loops, predictive modelling, and counterfactual scenario analysis.
 
 **Key Features**
 - Phase 6 — Tissue simulation: cells aggregate into tissue-like structures
@@ -136,7 +137,7 @@ A **deterministic cellular AI simulation** that models emergent behaviour across
 
 **Repository:** [latent-comm-platform](https://github.com/bei22002-cpu/latent-comm-platform)
 
-An **event-driven multi-agent platform** where agents communicate using **structured messages**, **embeddings**, and a **Compressed Reasoning Protocol (CRP)** rather than verbose natural language. Engineered for CPU-only hardware with a strong emphasis on token minimisation, determinism, and persistent memory.
+An **event-driven multi-agent platform** where agents communicate using **structured messages**, **embeddings**, and a **Compressed Reasoning Protocol (CRP)** rather than verbose natural language.
 
 **Key Features**
 - **Compressed Reasoning Protocol (CRP)**: compact symbolic payloads (opcodes + args) represent intent, plan, and results — no chat logs passed between agents
@@ -166,7 +167,7 @@ An **event-driven multi-agent platform** where agents communicate using **struct
 
 **Repository:** [small-business-n8n-automation](https://github.com/bei22002-cpu/small-business-n8n-automation)
 
-A **production-minded automation starter** that wires a self-hosted **n8n** instance to HubSpot, Gmail, Slack, Google Sheets, and Supabase — automating the full lead-nurture and deal-tracking lifecycle for small businesses without a traditional backend.
+A **production-minded automation starter** that wires a self-hosted **n8n** instance to HubSpot, Gmail, Slack, Google Sheets, and Supabase — automating the full lead-nurture and deal-tracking lifecycle.
 
 **Key Features**
 - HubSpot webhook ingestion for new leads and closed deals
@@ -188,6 +189,14 @@ A **production-minded automation starter** that wires a self-hosted **n8n** inst
 | Frontend Dashboard | React · TypeScript · Vite |
 | Integrations | HubSpot · Gmail · Slack · Google Sheets |
 | Containerisation | Docker · Docker Compose |
+
+---
+
+### 🧾 Canvas Study Help
+
+**Repository:** [Canvas-Study-Help](https://github.com/bei22002-cpu/Canvas-Study-Help)
+
+A Canvas-focused study helper repository.
 
 ---
 
