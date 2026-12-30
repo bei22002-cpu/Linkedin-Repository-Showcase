@@ -7,6 +7,7 @@
 ## 🗂 Table of Contents
 
 - [Projects](#-projects)
+  - [🩻 Slicebox — CT/MRI Viewer](#-slicebox--ctmri-viewer)
   - [🤖 NorthStar AI Platform](#-northstar-ai-platform)
   - [🌐 NorthStar Consulting Website](#-northstar-consulting-website)
   - [🧬 Cellular Signal Substrate](#-cellular-signal-substrate)
@@ -19,6 +20,14 @@
 ---
 
 ## 🚀 Projects
+
+---
+
+### 🩻 Slicebox — CT/MRI Viewer
+
+**Live demo:** [bei22002-cpu.github.io/slicebox](https://bei22002-cpu.github.io/slicebox/) · **Repository:** [slicebox](https://github.com/bei22002-cpu/slicebox)
+
+A browser-based CT/MRI viewer with 2D slices, 3D surface and volume views, millimetre measurement and STL export. Plain JavaScript and WebGL, built with AI assistance. A learning project, not a medical device.
 
 ---
 
@@ -197,3 +206,5 @@ A Canvas-focused study helper repository.
 ---
 
 *All projects listed here were designed and built by John Beimfohr.*
+
+Copyright (c) 2026 John Beimfohr. All rights reserved.
