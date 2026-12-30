@@ -1,6 +1,6 @@
 # John Beimfohr — Project Portfolio
 
-> A curated showcase of the projects I have designed, architected, and built — demonstrating full-stack, AI/ML, and platform engineering skills.
+> A showcase of projects I have designed and directed, many of them built with AI tools, covering full-stack, AI/ML, and platform work.
 
 ---
 
@@ -205,6 +205,6 @@ A Canvas-focused study helper repository.
 
 ---
 
-*All projects listed here were designed and built by John Beimfohr.*
+*These are projects I planned and directed. Much of the code and content was built with AI tools.*
 
 Copyright (c) 2026 John Beimfohr. All rights reserved.
