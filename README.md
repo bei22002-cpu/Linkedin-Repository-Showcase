@@ -1,13 +1,12 @@
 # John Beimfohr — Project Portfolio
 
-> A curated showcase of the projects I have designed, architected, and built — demonstrating full-stack, AI/ML, medical-tech, and platform engineering skills.
+> A curated showcase of the projects I have designed, architected, and built — demonstrating full-stack, AI/ML, and platform engineering skills.
 
 ---
 
 ## 🗂 Table of Contents
 
 - [Projects](#-projects)
-  - [🏥 Medical Interface Module](#-medical-interface-module)
   - [🤖 NorthStar AI Platform](#-northstar-ai-platform)
   - [🌐 NorthStar Consulting Website](#-northstar-consulting-website)
   - [🧬 Cellular Signal Substrate](#-cellular-signal-substrate)
@@ -20,32 +19,6 @@
 ---
 
 ## 🚀 Projects
-
----
-
-### 🏥 Medical Interface Module
-
-**Repository:** [JohnBeimfohrMedicalInterfaceModule](https://github.com/bei22002-cpu/JohnBeimfohrMedicalInterfacemoduel)
-
-An interactive **3-D cardiology exam-room visualization** platform built for clinical and educational settings. Renders real patient encounter meshes from DICOM/GLB pipelines and supports live scene presets (normal cycle, LAD stenosis, PCI, TAVR). Ships with a fully offline demo mode so clinicians can explore without a network connection.
-
-**Key Features**
-- Real-time 3-D heart rendering with scene-preset switching (LAD Stenosis → PCI → TAVR)
-- Offline-capable demo tour using bundled GLB encounter mesh
-- DICOM / 3-D mesh ingestion pipeline (`workspace/` bundles included)
-- Fleet device API for MDM management of clinical devices
-- `medviz3d` MVP module for reusable medical visualisation components
-
-**Tech Stack**
-
-| Layer | Technology |
-|-------|-----------|
-| Frontend | React · TypeScript · Vite |
-| 3-D Rendering | Three.js |
-| Backend Services | Python (FastAPI-style microservices) |
-| Imaging Pipeline | DICOM / mesh conversion scripts |
-| Infrastructure | Docker · Docker Compose |
-| Package Manager | npm |
 
 ---
 
@@ -204,12 +177,11 @@ A Canvas-focused study helper repository.
 
 | Domain | Technologies |
 |--------|-------------|
-| **Frontend** | React · TypeScript · Vite · Three.js · HTML/CSS · JavaScript |
+| **Frontend** | React · TypeScript · Vite · HTML/CSS · JavaScript |
 | **Backend** | FastAPI · Python · Node.js · SQLAlchemy · Express · REST API design |
 | **Databases** | PostgreSQL · Supabase · SQLite |
 | **Auth & Security** | JWT (HS256) · bcrypt · environment-variable secret management |
 | **AI / Simulation** | Multi-agent systems · CRP · LLM orchestration · lead scoring · cellular automata · embeddings · FAISS · hnswlib |
-| **Medical Tech** | 3-D medical rendering · DICOM pipeline · GLB mesh handling · Three.js |
 | **Automation** | n8n · HubSpot webhooks · Gmail automation · Slack integration · Google Sheets |
 | **DevOps / Infra** | Docker · Docker Compose · Netlify · serverless functions · GitHub Actions |
 | **Data & APIs** | SerpAPI integration · REST API design · Pydantic schemas · httpx |
